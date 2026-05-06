@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html class="html" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="body">
+    
+    <div class="full-page-container">
+                             
+        <div class="form-area-contact-page">
+
+            <div class="logo">
+                <img src="../assets/Burgundy Placeholder Logo.png" alt="generic-logo-placeholder" class="logo-width">
+            </div>
+        
+            <div class="contact-layout">
+    
+                <form class="contact-form">
+                    <fieldset class="fieldset">
+
+                        <h1 class="heading">
+                            Talk To Us!
+                        </h1>
+                        
+                        <div class="preferred-contact">
+                            <label for="contact_method">Preferred Contact Method</label>
+                            <select id="contact_method" name="contact_method" required>
+                            <option value="" disabled selected>Select an option...</option>
+                            <option value="email">Email</option>
+                            <option value="phone">Phone</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="full_name">
+                                Full Name
+                            </label>
+                            <input type="text" id="full_name" name="full_name" autocomplete="name" required>
+
+                        </div>
+
+                        <div>
+                            <label for="user_email">
+                                Email
+                            </label>
+                            <input type="email" id="user_email" name="email">
+                        </div>               
+                    
+                        <div>
+                            <label for="phone">
+                                Phone Number
+                            </label>
+                            <input type="tel" id="phone" name="phone" autocomplete="tel">
+                        </div>
+                        
+                        <div class="button-container">
+                            <button class="contact-submit-button">
+                                Submit
+                            </button>
+                        </div>
+                                                           
+                    </fieldset>
+                </form>
+                            
+            </div>
+            
+        </div>
+
+        <div class="contact-info">
+                    <table class="info-table">
+                        <tr>
+                            <th colspan="2" class="company-name">Brief.io</th>
+                        </tr>
+                        <tr>
+                            <td>Address</td>
+                            <td>390 Park Ave, New York, NY 10022</td>
+                        </tr>
+                        <tr>
+                            <td>Phone</td>
+                            <td>212-825-7685</td>
+                        </tr>
+                        <tr>
+                            <td>Hours</td>
+                            <td>Mon - Friday: 8am - 6pm</td>
+                        </tr>
+                    </table>
+        </div>
+        
+    </div>
+
+</body>
+</html>
